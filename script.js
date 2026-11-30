@@ -103,7 +103,7 @@ function find_optimal_path(word) {
 
     word_list.push("POOP")
     return {
-        path: word_list.reverse(),
+        path: word_list,
         distance: poop_distance[word].distance
     }
 }

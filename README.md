@@ -1,6 +1,6 @@
 # poople solver
 
-solver for the poople game!
+solver for the poople game
 
 uses words from `words_alpha.txt` from [this repo](https://github.com/dwyl/english-words/tree/master)
 
