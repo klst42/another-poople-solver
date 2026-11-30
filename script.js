@@ -1,3 +1,5 @@
+//logic from https://www.peterlicari.com/posts/solving_poople_26/ 
+
 let graph = new Map()
 let poop_distance = {}
 let visited = new Set()
@@ -29,7 +31,6 @@ function check_adjacency(words) {
         }
     }
 
-    //defaultdict equivalent?
     const graph = new Map()
     
     for (const group of buckets.values()) {
