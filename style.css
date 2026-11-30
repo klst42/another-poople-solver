@@ -1,0 +1,47 @@
+body {
+  background: #353535;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.container {
+  text-align: center;
+  color: #ffffff;
+}
+
+input {
+  padding: 15px;
+  text-transform: uppercase;
+  text-align: center;
+  background: #bdbbb0;
+  border: none;
+  border-radius: 5px;
+  color: #353535;
+  letter-spacing: 4px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: bold;
+  font-size: 1.15rem;
+}
+
+button {
+  padding: 15px;
+  background: #bdbbb0;
+  color: #353535;
+  border: none;
+  border-radius: 6px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: bold;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background: #bdbbb0;
+}
+
+#status {
+  color: #ffffff;
+  margin-top: 25px;
+}
